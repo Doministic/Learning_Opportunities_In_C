@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Hangman/Hangman.vcxproj" />
+  <Project Path="Learning_Opportunities_In_C/Learning_Opportunities_In_C.vcxproj" />
+</Solution>
